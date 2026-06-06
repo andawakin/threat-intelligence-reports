@@ -1,0 +1,2 @@
+indicator,type,description,confidence,source,tlp,notes
+example_observable,behavioral_observable,Replace with source-based observable,Low,N/A,CLEAR,Do not publish unsourced indicators.

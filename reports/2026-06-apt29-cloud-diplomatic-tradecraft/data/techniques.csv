@@ -1,0 +1,9 @@
+technique_id,technique_name,tactic,score,confidence,comment
+T1110.003,Password Spraying,Credential Access,3,High,Low-and-slow password spraying is a recurring cloud-access concern.
+T1078.004,Valid Accounts: Cloud Accounts,Initial Access / Persistence,3,High,Cloud account abuse is central to the defensive model.
+T1098,Account Manipulation,Persistence,3,High,"OAuth, service principal, and permission changes are high-value hunting targets."
+T1114.002,Remote Email Collection,Collection,3,High,Mailbox access and remote email collection are recurring public-source concerns.
+T1059.009,Cloud API,Execution,2,Medium,Cloud APIs such as Microsoft Graph are relevant to cloud operations.
+T1566.002,Spearphishing Link,Initial Access,3,High,Diplomatic phishing operations are documented in public reporting.
+T1027,Obfuscated Files or Information,Defense Evasion,2,Medium,Payload staging and anti-analysis controls support this mapping.
+T1071.001,Web Protocols,Command and Control,2,Medium,Web-based delivery and communications are recurring themes.

@@ -1,0 +1,4 @@
+indicator,type,description,confidence,source,tlp,notes
+ntdsutil_create_full,command_line_pattern,Suspicious Ntdsutil usage to create domain-controller installation media,Medium,Microsoft Volt Typhoon reporting,CLEAR,Behavioral; tune for admin workflows.
+netsh_interface_portproxy,command_line_pattern,Creation or modification of Windows portproxy rules,Medium,Microsoft Volt Typhoon reporting,CLEAR,Not actor-unique but high-value when correlated.
+soho_router_proxy_path,infrastructure_pattern,Administrative sign-ins or C2-like traffic routed through suspicious SOHO networks,High,DOJ / MITRE KV Botnet reporting,CLEAR,"Pattern, not atomic indicator."

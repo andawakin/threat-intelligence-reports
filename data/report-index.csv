@@ -1,0 +1,11 @@
+slug,title,actor,confidence,motivation
+2026-06-apt29-cloud-diplomatic-tradecraft,"APT29 Cloud and Diplomatic Tradecraft Profile","APT29","Medium-High","Espionage"
+2026-06-volt-typhoon-lotl-critical-infrastructure,"Volt Typhoon Living-off-the-Land Critical Infrastructure Profile","Volt Typhoon","Medium-High","Strategic access, espionage, and potential pre-positioning"
+2026-06-apt41-dual-espionage-cybercrime,"APT41 Dual Espionage and Cybercrime Tradecraft Profile","APT41","Medium-High","Mixed espionage and financially motivated activity"
+2026-06-lazarus-group-financial-espionage-profile,"Lazarus Group Financial Theft and Espionage Profile","Lazarus Group","Medium-High","Financial theft, espionage, and destructive activity"
+2026-06-sandworm-destructive-ics-risk-profile,"Sandworm Destructive and ICS-Risk Profile","Sandworm Team","Medium-High","Disruption, destruction, espionage, and military-aligned effects"
+2026-06-apt28-military-intelligence-phishing-profile,"APT28 Military Intelligence Phishing and Credential Operations Profile","APT28","Medium-High","Espionage and military or political intelligence collection"
+2026-06-turla-long-term-espionage-profile,"Turla Long-Term Espionage and Stealth Tradecraft Profile","Turla","Medium-High","Long-term espionage"
+2026-06-oilrig-middle-east-espionage-profile,"OilRig Middle East Espionage Tradecraft Profile","OilRig","Medium-High","Espionage and regional strategic collection"
+2026-06-kimsuky-dprk-social-engineering-profile,"Kimsuky DPRK Social Engineering and Espionage Profile","Kimsuky","Medium-High","Espionage, policy intelligence, and regional collection"
+2026-06-apt33-aviation-energy-espionage-profile,"APT33 Aviation and Energy Espionage Profile","APT33","Medium","Espionage with potential destructive-risk context"

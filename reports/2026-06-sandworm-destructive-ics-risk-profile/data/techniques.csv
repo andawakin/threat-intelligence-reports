@@ -1,0 +1,9 @@
+technique_id,technique_name,tactic,score,confidence,comment
+T1485,Data Destruction,Impact,3,High,Destructive data impact is central to Sandworm public reporting.
+T1489,Service Stop,Impact,3,High,Stopping services can support destructive or disruptive effects.
+T1490,Inhibit System Recovery,Impact,3,High,Recovery inhibition is a key defender concern in wiper scenarios.
+T1561.002,Disk Structure Wipe,Impact,3,High,Disk wipe behavior is relevant to destructive campaigns.
+T1566,Phishing,Initial Access,3,High,Phishing or social engineering is a central initial access theme in public reporting.
+T1078,Valid Accounts,Initial Access / Persistence,2,Medium,Credential use can support stealthy access and persistence.
+T1059,Command and Scripting Interpreter,Execution,2,Medium,Scripted execution is relevant to post-compromise activity.
+T1105,Ingress Tool Transfer,Command and Control,2,Medium,Tool transfer supports staged operations.

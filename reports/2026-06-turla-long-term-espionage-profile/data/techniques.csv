@@ -1,0 +1,9 @@
+technique_id,technique_name,tactic,score,confidence,comment
+T1566,Phishing,Initial Access,3,High,Phishing or social engineering is a central initial access theme in public reporting.
+T1078,Valid Accounts,Initial Access / Persistence,2,Medium,Credential use can support stealthy access and persistence.
+T1059,Command and Scripting Interpreter,Execution,2,Medium,Scripted execution is relevant to post-compromise activity.
+T1105,Ingress Tool Transfer,Command and Control,2,Medium,Tool transfer supports staged operations.
+T1071.001,Web Protocols,Command and Control,2,Medium,Web protocols are common in public C2 reporting.
+T1027,Obfuscated Files or Information,Defense Evasion,2,Medium,Obfuscation is common in malware and delivery chains.
+T1082,System Information Discovery,Discovery,2,Medium,System profiling supports follow-on activity.
+T1005,Data from Local System,Collection,2,Medium,Local data collection supports espionage objectives.

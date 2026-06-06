@@ -1,0 +1,9 @@
+technique_id,technique_name,tactic,score,confidence,comment
+T1078,Valid Accounts,Initial Access / Persistence,3,High,Valid credential use is a central public-source theme.
+T1059.001,PowerShell,Execution,3,High,PowerShell appears in public reporting for discovery and operations.
+T1059.003,Windows Command Shell,Execution,3,High,Command-line activity is central to reported hands-on-keyboard behavior.
+T1003.003,OS Credential Dumping: NTDS,Credential Access,3,High,Ntdsutil-related credential material collection is publicly documented.
+T1090,Proxy,Command and Control,3,High,Proxying through SOHO devices and internal portproxy behavior are core themes.
+T1584.008,Compromise Infrastructure: Network Devices,Resource Development,3,High,KV Botnet reporting highlights compromised SOHO routers.
+T1087,Account Discovery,Discovery,2,Medium,Account enumeration fits the discovery stage.
+T1018,Remote System Discovery,Discovery,2,Medium,Remote discovery is relevant in post-compromise operations.

@@ -1,0 +1,4 @@
+indicator,type,description,confidence,source,tlp,notes
+new_oauth_app_with_mail_permissions,cloud_observable,New OAuth application or service principal with mailbox or directory permissions,High,Microsoft / CISA cloud guidance,CLEAR,Behavioral observable; tune to tenant baseline.
+low_and_slow_password_spray,identity_observable,Distributed failed sign-ins across many accounts followed by one or more successful logins,High,Microsoft / MITRE reporting,CLEAR,"Behavioral, not actor-unique."
+rare_graph_api_mail_access,cloud_observable,Rare app or principal accessing mail via Graph/EWS at unusual volume,High,Microsoft / MITRE reporting,CLEAR,Prioritize high-risk users and sensitive mailboxes.

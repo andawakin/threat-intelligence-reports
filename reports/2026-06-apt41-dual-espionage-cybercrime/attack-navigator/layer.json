@@ -1,0 +1,108 @@
+{
+  "versions": {
+    "attack": "16",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "name": "APT41 Dual Espionage and Cybercrime Tradecraft Profile",
+  "domain": "enterprise-attack",
+  "description": "Public-source ATT&CK layer for APT41 tradecraft analysis.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Network Devices",
+      "SaaS",
+      "IaaS"
+    ]
+  },
+  "techniques": [
+    {
+      "techniqueID": "T1190",
+      "score": 3,
+      "comment": "Exploit Public-Facing Application: Public reporting includes exploitation of internet-facing applications.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1505.003",
+      "score": 3,
+      "comment": "Web Shell: Web shells are a recurring persistence and execution mechanism.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1574.001",
+      "score": 2,
+      "comment": "DLL Search Order Hijacking: Reported in DUST-related activity.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1574.002",
+      "score": 3,
+      "comment": "DLL Side-Loading: DLL side-loading is a strong public-source theme.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 2,
+      "comment": "Service Execution: Windows services are relevant in reported malware execution.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 2,
+      "comment": "Match Legitimate Name or Location: Masquerading and legitimate-looking file names appear in reporting.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1027.013",
+      "score": 3,
+      "comment": "Encrypted/Encoded File: Encrypted payloads are reported in DUSTTRAP activity.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 2,
+      "comment": "Web Protocols: Web/CDN-related communication is relevant.",
+      "color": "#ffe766"
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#fff2b2",
+      "#ffe766",
+      "#ffb000"
+    ],
+    "minValue": 0,
+    "maxValue": 3
+  },
+  "legendItems": [
+    {
+      "label": "Low confidence / limited reporting",
+      "color": "#fff2b2"
+    },
+    {
+      "label": "Medium confidence / supported behavior",
+      "color": "#ffe766"
+    },
+    {
+      "label": "High confidence / central tradecraft",
+      "color": "#ffb000"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Author",
+      "value": "Nikita Akimov (@andawakin)"
+    },
+    {
+      "name": "TLP",
+      "value": "CLEAR"
+    },
+    {
+      "name": "Scope",
+      "value": "Public-source defensive threat intelligence"
+    }
+  ]
+}

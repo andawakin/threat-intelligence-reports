@@ -1,0 +1,108 @@
+{
+  "versions": {
+    "attack": "16",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "name": "Sandworm Destructive and ICS-Risk Profile",
+  "domain": "enterprise-attack",
+  "description": "Public-source ATT&CK layer for Sandworm Team tradecraft analysis.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Network Devices",
+      "SaaS",
+      "IaaS"
+    ]
+  },
+  "techniques": [
+    {
+      "techniqueID": "T1485",
+      "score": 3,
+      "comment": "Data Destruction: Destructive data impact is central to Sandworm public reporting.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1489",
+      "score": 3,
+      "comment": "Service Stop: Stopping services can support destructive or disruptive effects.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 3,
+      "comment": "Inhibit System Recovery: Recovery inhibition is a key defender concern in wiper scenarios.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1561.002",
+      "score": 3,
+      "comment": "Disk Structure Wipe: Disk wipe behavior is relevant to destructive campaigns.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 3,
+      "comment": "Phishing: Phishing or social engineering is a central initial access theme in public reporting.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 2,
+      "comment": "Valid Accounts: Credential use can support stealthy access and persistence.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 2,
+      "comment": "Command and Scripting Interpreter: Scripted execution is relevant to post-compromise activity.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 2,
+      "comment": "Ingress Tool Transfer: Tool transfer supports staged operations.",
+      "color": "#ffe766"
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#fff2b2",
+      "#ffe766",
+      "#ffb000"
+    ],
+    "minValue": 0,
+    "maxValue": 3
+  },
+  "legendItems": [
+    {
+      "label": "Low confidence / limited reporting",
+      "color": "#fff2b2"
+    },
+    {
+      "label": "Medium confidence / supported behavior",
+      "color": "#ffe766"
+    },
+    {
+      "label": "High confidence / central tradecraft",
+      "color": "#ffb000"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Author",
+      "value": "Nikita Akimov (@andawakin)"
+    },
+    {
+      "name": "TLP",
+      "value": "CLEAR"
+    },
+    {
+      "name": "Scope",
+      "value": "Public-source defensive threat intelligence"
+    }
+  ]
+}

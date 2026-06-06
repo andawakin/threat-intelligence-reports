@@ -1,0 +1,108 @@
+{
+  "versions": {
+    "attack": "16",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "name": "APT29 Cloud and Diplomatic Tradecraft Profile",
+  "domain": "enterprise-attack",
+  "description": "Public-source ATT&CK layer for APT29 tradecraft analysis.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Network Devices",
+      "SaaS",
+      "IaaS"
+    ]
+  },
+  "techniques": [
+    {
+      "techniqueID": "T1110.003",
+      "score": 3,
+      "comment": "Password Spraying: Low-and-slow password spraying is a recurring cloud-access concern.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1078.004",
+      "score": 3,
+      "comment": "Valid Accounts: Cloud Accounts: Cloud account abuse is central to the defensive model.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 3,
+      "comment": "Account Manipulation: OAuth, service principal, and permission changes are high-value hunting targets.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1114.002",
+      "score": 3,
+      "comment": "Remote Email Collection: Mailbox access and remote email collection are recurring public-source concerns.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1059.009",
+      "score": 2,
+      "comment": "Cloud API: Cloud APIs such as Microsoft Graph are relevant to cloud operations.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 3,
+      "comment": "Spearphishing Link: Diplomatic phishing operations are documented in public reporting.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 2,
+      "comment": "Obfuscated Files or Information: Payload staging and anti-analysis controls support this mapping.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 2,
+      "comment": "Web Protocols: Web-based delivery and communications are recurring themes.",
+      "color": "#ffe766"
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#fff2b2",
+      "#ffe766",
+      "#ffb000"
+    ],
+    "minValue": 0,
+    "maxValue": 3
+  },
+  "legendItems": [
+    {
+      "label": "Low confidence / limited reporting",
+      "color": "#fff2b2"
+    },
+    {
+      "label": "Medium confidence / supported behavior",
+      "color": "#ffe766"
+    },
+    {
+      "label": "High confidence / central tradecraft",
+      "color": "#ffb000"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Author",
+      "value": "Nikita Akimov (@andawakin)"
+    },
+    {
+      "name": "TLP",
+      "value": "CLEAR"
+    },
+    {
+      "name": "Scope",
+      "value": "Public-source defensive threat intelligence"
+    }
+  ]
+}

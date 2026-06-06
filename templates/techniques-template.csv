@@ -1,0 +1,2 @@
+technique_id,technique_name,tactic,score,confidence,comment
+T1566,Phishing,Initial Access,2,Medium,Replace with source-based evidence.

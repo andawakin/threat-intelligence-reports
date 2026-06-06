@@ -1,0 +1,4 @@
+indicator,type,description,confidence,source,tlp,notes
+oilrig_phishing_or_lure_pattern,social_engineering_pattern,"Actor-relevant lure or social engineering pattern aligned to Government, energy, defense, telecommunications, and Middle East-focused organizations.",Medium,Public source reporting,CLEAR,"Use as a contextual hunting lead, not standalone attribution."
+oilrig_suspicious_execution_sequence,process_sequence,"Initial access followed by script execution, discovery, and staged collection",Medium,Public source reporting,CLEAR,Correlate across endpoint and identity logs.
+oilrig_victimology_match,victimology_indicator,"Targeting pattern consistent with Government, energy, defense, telecommunications, and Middle East-focused organizations.",Medium,Public source reporting,CLEAR,Use for prioritization and threat modeling.

@@ -1,0 +1,114 @@
+{
+  "versions": {
+    "attack": "16",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "name": "Kimsuky DPRK Social Engineering and Espionage Profile",
+  "domain": "enterprise-attack",
+  "description": "Public-source ATT&CK layer for Kimsuky tradecraft analysis.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Network Devices",
+      "SaaS",
+      "IaaS"
+    ]
+  },
+  "techniques": [
+    {
+      "techniqueID": "T1566.002",
+      "score": 3,
+      "comment": "Spearphishing Link: Credential-harvesting and lure-based phishing are central themes.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1589",
+      "score": 2,
+      "comment": "Gather Victim Identity Information: Policy and expert targeting requires victim research.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1114",
+      "score": 3,
+      "comment": "Email Collection: Mailbox collection supports intelligence requirements.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 2,
+      "comment": "Command and Scripting Interpreter: Scripted execution is relevant to post-compromise activity.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 2,
+      "comment": "Ingress Tool Transfer: Tool transfer supports staged operations.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 2,
+      "comment": "Web Protocols: Web protocols are common in public C2 reporting.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 2,
+      "comment": "Obfuscated Files or Information: Obfuscation is common in malware and delivery chains.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 2,
+      "comment": "System Information Discovery: System profiling supports follow-on activity.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 2,
+      "comment": "Data from Local System: Local data collection supports espionage objectives.",
+      "color": "#ffe766"
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#fff2b2",
+      "#ffe766",
+      "#ffb000"
+    ],
+    "minValue": 0,
+    "maxValue": 3
+  },
+  "legendItems": [
+    {
+      "label": "Low confidence / limited reporting",
+      "color": "#fff2b2"
+    },
+    {
+      "label": "Medium confidence / supported behavior",
+      "color": "#ffe766"
+    },
+    {
+      "label": "High confidence / central tradecraft",
+      "color": "#ffb000"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Author",
+      "value": "Nikita Akimov (@andawakin)"
+    },
+    {
+      "name": "TLP",
+      "value": "CLEAR"
+    },
+    {
+      "name": "Scope",
+      "value": "Public-source defensive threat intelligence"
+    }
+  ]
+}

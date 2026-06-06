@@ -1,0 +1,14 @@
+name: Quality Check
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  validate-iocs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate IOC CSV files
+        run: python scripts/validate_iocs.py reports/*/iocs/iocs.csv

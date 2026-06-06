@@ -1,0 +1,9 @@
+technique_id,technique_name,tactic,score,confidence,comment
+T1190,Exploit Public-Facing Application,Initial Access,3,High,Public reporting includes exploitation of internet-facing applications.
+T1505.003,Web Shell,Persistence,3,High,Web shells are a recurring persistence and execution mechanism.
+T1574.001,DLL Search Order Hijacking,Defense Evasion,2,Medium,Reported in DUST-related activity.
+T1574.002,DLL Side-Loading,Defense Evasion,3,High,DLL side-loading is a strong public-source theme.
+T1569.002,Service Execution,Execution,2,Medium,Windows services are relevant in reported malware execution.
+T1036.005,Match Legitimate Name or Location,Defense Evasion,2,Medium,Masquerading and legitimate-looking file names appear in reporting.
+T1027.013,Encrypted/Encoded File,Defense Evasion,3,High,Encrypted payloads are reported in DUSTTRAP activity.
+T1071.001,Web Protocols,Command and Control,2,Medium,Web/CDN-related communication is relevant.

@@ -1,0 +1,108 @@
+{
+  "versions": {
+    "attack": "16",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "name": "Volt Typhoon Living-off-the-Land Critical Infrastructure Profile",
+  "domain": "enterprise-attack",
+  "description": "Public-source ATT&CK layer for Volt Typhoon tradecraft analysis.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Network Devices",
+      "SaaS",
+      "IaaS"
+    ]
+  },
+  "techniques": [
+    {
+      "techniqueID": "T1078",
+      "score": 3,
+      "comment": "Valid Accounts: Valid credential use is a central public-source theme.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 3,
+      "comment": "PowerShell: PowerShell appears in public reporting for discovery and operations.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 3,
+      "comment": "Windows Command Shell: Command-line activity is central to reported hands-on-keyboard behavior.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1003.003",
+      "score": 3,
+      "comment": "OS Credential Dumping: NTDS: Ntdsutil-related credential material collection is publicly documented.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 3,
+      "comment": "Proxy: Proxying through SOHO devices and internal portproxy behavior are core themes.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1584.008",
+      "score": 3,
+      "comment": "Compromise Infrastructure: Network Devices: KV Botnet reporting highlights compromised SOHO routers.",
+      "color": "#ffb000"
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 2,
+      "comment": "Account Discovery: Account enumeration fits the discovery stage.",
+      "color": "#ffe766"
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 2,
+      "comment": "Remote System Discovery: Remote discovery is relevant in post-compromise operations.",
+      "color": "#ffe766"
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#fff2b2",
+      "#ffe766",
+      "#ffb000"
+    ],
+    "minValue": 0,
+    "maxValue": 3
+  },
+  "legendItems": [
+    {
+      "label": "Low confidence / limited reporting",
+      "color": "#fff2b2"
+    },
+    {
+      "label": "Medium confidence / supported behavior",
+      "color": "#ffe766"
+    },
+    {
+      "label": "High confidence / central tradecraft",
+      "color": "#ffb000"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Author",
+      "value": "Nikita Akimov (@andawakin)"
+    },
+    {
+      "name": "TLP",
+      "value": "CLEAR"
+    },
+    {
+      "name": "Scope",
+      "value": "Public-source defensive threat intelligence"
+    }
+  ]
+}

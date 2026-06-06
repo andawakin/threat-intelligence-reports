@@ -1,0 +1,4 @@
+indicator,type,description,confidence,source,tlp,notes
+web_server_spawns_shell,process_sequence,Web server process spawning command shell or scripting engine,High,Mandiant / MITRE APT41 reporting,CLEAR,High-value detection pattern.
+signed_binary_loads_rare_dll,endpoint_observable,Signed executable loading unusual DLL from user-writable or unexpected path,High,Mandiant DUST reporting,CLEAR,Tune with allowlists.
+new_service_legitimate_looking_name,endpoint_observable,New Windows service with plausible name but unusual binary path,Medium,Mandiant DUST reporting,CLEAR,Behavioral observable.
